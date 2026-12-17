@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Alex",
+    "email": "alex@test.com",
+    "projects": [
+      {
+        "id": 1,
+        "title": "CLI Tool",
+        "description": "A cli app",
+        "due_date": "2026-12-31",
+        "tasks": [
+          {
+            "id": 1,
+            "title": "Implement add-task",
+            "status": "done",
+            "assigned_to": "Alex"
+          },
+          {
+            "id": 2,
+            "title": "Write tests",
+            "status": "todo",
+            "assigned_to": "Sam"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sam",
+    "email": "sam@test.com",
+    "projects": [
+      {
+        "id": 2,
+        "title": "Website",
+        "description": "Company website",
+        "due_date": "2026-11-15",
+        "tasks": []
+      }
+    ]
+  }
+]
